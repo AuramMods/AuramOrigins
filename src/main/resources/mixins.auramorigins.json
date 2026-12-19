@@ -1,0 +1,44 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "mixinextras": {"minVersion": "0.5.0"},
+  "package": "art.arcane.auramorigins.mixin",
+  "plugin": "art.arcane.auramorigins.mixin.OriginsMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "auramorigins.refmap.json",
+  "mixins": [
+    "origin.ZeroFirstJoinMixin",
+    "origin.InitialDimensionSafeSpawnMixin",
+    "origin.ResetPlayerListAccess",
+    "origin.ResetStatsAccess",
+    "origin.ResetWorldStorageAccess",
+    "origin.ZeroServerConnectionMixin",
+    "origin.ZeroServerPlayerMixin",
+    "origin.OriginGameModeMixin",
+    "origin.AristocratPlacementMixin",
+    "origin.AristocratHarvestMixin",
+    "imperium.AristocratEditMixin",
+    "imperium.AristocratBlockChangeAccess",
+    "imperium.AristocratPortableOwnerAccess",
+    "imperium.AristocratPodMixin",
+    "imperium.AristocratRohSupplyMixin",
+    "drugs.AristocratPeyoteFlightMixin",
+    "minecraft.AdvancementChatMixin",
+    "ftbessentials.OriginTeleportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "server": [],
+  "client": [
+    "origin.ZeroLocalPlayerMixin",
+    "origin.ZeroGameRendererMixin",
+    "origin.ZeroMinecraftMixin",
+    "origin.ZeroClientAdvancementsMixin",
+    "origin.ZeroKeyboardMixin",
+    "origin.ZeroMouseMixin",
+    "origin.ZeroPauseBackgroundMixin",
+    "origin.ZeroClientConnectionMixin",
+    "jade.AristocratToolHintMixin"
+  ]
+}
