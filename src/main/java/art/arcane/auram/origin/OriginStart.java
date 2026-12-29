@@ -446,6 +446,10 @@ public final class OriginStart {
             return;
         }
 
+        // This callback runs before the listener's post-doTick restore. Cross-dimension
+        // teleport updates the entity position without refreshing the connection snapshot.
+        player.connection.resetPosition();
+
         OriginDefinition origin = departure.origin();
         CompoundTag profile = OriginApi.profile(player);
         profile.remove(WAITING);
